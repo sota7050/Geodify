@@ -472,8 +472,8 @@ class $modify(MenuLayer) {
 
 ADD_TAG("gd/PlayLayer");
 class $modify(MyPlayLayer, PlayLayer) {
-	bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
-		if (!PlayLayer::init(level, useReplay, dontCreateObjects)) return false;
+	bool init(GJGameLevel* level, bool dontCreateObjects) {
+		if (!PlayLayer::init(level, dontCreateObjects)) return false;
 
         if (Mod::get()->getSettingValue<std::string>("background-type") != "Disabled") {
             auto bgOn = Mod::get()->getSettingValue<bool>("gd/PlayLayer");
