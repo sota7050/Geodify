@@ -1,0 +1,21 @@
+name: Build iOS
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: geode-sdk/build-geode-mod@main
+        id: build
+        with:
+          sdk: v6.1.0
+          target: iOS
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Geodify-iOS
+          path: ${{ steps.build.outputs.build-output }}
