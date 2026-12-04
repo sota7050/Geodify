@@ -617,6 +617,7 @@ class $modify(MySecretRewardsLayer, SecretRewardsLayer) {
 	}
 };
 
+#ifndef GEODE_IS_IOS
 ADD_TAG("gd/UIOptionsLayer");
 class $modify(MyUIOptionsLayer, UIOptionsLayer) {
 	bool init(bool p0) {
@@ -642,6 +643,7 @@ class $modify(MyUIOptionsLayer, UIOptionsLayer) {
 	}
 };
 
+#endif
 ADD_TAG("gd/UIPOptionsLayer");
 class $modify(MyUIPOptionsLayer, UIPOptionsLayer) {
 	bool init() {
