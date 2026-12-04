@@ -11,7 +11,7 @@ struct FMODEngineSaved {
 
 class $modify(MyFMODAudioEngine, FMODAudioEngine) {
 public:
-    void playMusic(gd::string name, bool shouldLoop, float fadeInTime, int channel) {
+    void playMusic(std::string name, bool shouldLoop, float fadeInTime, int channel) {
         //log::debug("Playing music: {}", name);
         std::string_view nameStr = name; 
         Saved.name = nameStr;
